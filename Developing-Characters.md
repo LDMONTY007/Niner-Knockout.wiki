@@ -228,7 +228,3 @@ Place your sprites/2D art into the sprites folder and add your animations to the
   | Up Smash | Button East + Left Stick **Tap** Up | 'O' + 'W'  |
   | Down Smash | Button East + Left Stick **Tap** Down | 'O' + 'S'  |
   | Forward Smash | Button East + Left Stick **Tap** (Left or Right) | 'I' + ('A' or 'D')  |
-
-## License 
-
-[MIT](https://choosealicense.com/licenses/mit/)

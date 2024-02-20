@@ -214,3 +214,10 @@ Place your sprites/2D art into the sprites folder and add your animations to the
   | Up Smash | Button East + Left Stick **Tap** Up | 'O' + 'W'  |
   | Down Smash | Button East + Left Stick **Tap** Down | 'O' + 'S'  |
   | Forward Smash | Button East + Left Stick **Tap** (Left or Right) | 'I' + ('A' or 'D')  |
+   
+  | Misc Attack | Conditions Controller Input | Conditions Keyboard Input |
+  |     :---:      |     :---:      |     :---:      |
+  | Dash Attack | Button East + player is dashing | 'O' + player is dashing  |
+
+
+

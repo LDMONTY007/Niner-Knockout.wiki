@@ -139,20 +139,23 @@ Place your sprites/2D art into the sprites folder and add your animations to the
 
 1. At least have your character sprite made by this step.
     - Place your sprites into the "Characters/CharacterName/Sprites" Folder you made earlier.
-    - Next, open your prefab.
+    - Next, open your prefab (Double click on the prefab in "Characters/CharacterName" to open it).
     - Drag your Sprite onto the "Sprite Parent" object.
     - This creates a new child object which will be the object
     - you animate.
     - If you cannot see your sprite set the position to be (0, 0, 0).
-    - Also, add an empty GameObject as a child of your sprite
-      - Add a "BoxCollider2D" Component to it and set "isTrigger" to true.
-      - Add the "HurtBox.cs" component to it.
-      - I should rearrange this so that you add it later but this works as well. 
    
    ![CreateSpriteInPrefab](https://github.com/LDMONTY007/Niner-Knockout/assets/69697953/b6fd92b6-5e7c-4b4f-9efd-af7597dbe2c8)
 
+2. Adding the Shield and Hurtbox
+    - There should be two objects named "ShieldParent" and "Hurtbox".
+    - If you do not see them, navigate to the "Characters/UtilityPrefabs" folder and copy them into your character prefab. (Ctrl-C, Ctrl-V)
+    - Drag both of those objects under your character's sprite. 
+    ![AddHurtboxAndShield](https://github.com/LDMONTY007/Niner-Knockout/assets/69697953/190e0a6e-fb41-4611-9066-2ca68db25cd8)
+    
+    - Drag each object into the reference for the script.
    
-2. Setting up the animator
+3. Setting up the animator
 
   > In this section go over how to make a copy of the NormTheNiner animator and
   > Replace the animations in it with their animations.    

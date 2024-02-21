@@ -60,6 +60,9 @@ Now, add your character folder to your "favorites" in the [Project window](https
     ![CreateScriptableObjects](https://github.com/LDMONTY007/Niner-Knockout/assets/69697953/5ead37cd-e369-4ec9-b8c5-86b70e46338b)
 
 3. Copy (Ctrl+C) the CharacterBase.prefab (Assets/Characters/CharacterBase.prefab) and paste it in your Character Folder (Ctrl-V)
+   
+   ![CreateCharacterPrefab](https://github.com/LDMONTY007/Niner-Knockout/assets/69697953/af3c6e4e-183a-4404-bf3f-11f5f6b86ccc)
+
 4. Rename the prefab to be your character's name (PascalCase)
 5. If you haven't created animations/art for your character please follow [Art](#art) and then return here.
 
@@ -102,12 +105,22 @@ Now, add your character folder to your "favorites" in the [Project window](https
         
      </details>
 
+### Setup Character Icon
+### Setup Character Moveset
 ### Setup Character Prefab
 
 > TODO:
 > Write this so that they understand how to add their Character script to the prefab.
 > Then, let them go into the art section, and in the art section show them how to
 > set up their prefab to have their sprite and their animator/animations. 
+
+  1. Inside your character prefab (you can open the prefab by double-clicking it in the project view), 
+     select the parent object in the hierarchy (It should be called CharacterBase if you didn't change it). 
+  2. Drag the "CharacterName.cs" script that you just created onto the "CharacterBase" object.
+     - You'll be able to fine-tune its values later.
+  
+  ![AddCharacterScript](https://github.com/LDMONTY007/Niner-Knockout/assets/69697953/adb9f681-d802-422f-9367-8e546213a6b9)
+
 
 ## Art
 

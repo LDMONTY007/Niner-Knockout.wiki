@@ -105,7 +105,6 @@ Now, add your character folder to your "favorites" in the [Project window](https
         
      </details>
 
-### Setup Character Icon
 ### Setup Character Moveset
 ### Setup Character Prefab
 
@@ -191,6 +190,26 @@ Place your sprites/2D art into the sprites folder and add your animations to the
   - Go into the prefab and assign your moveset reference to the moveset file you created earlier.
       
      ![AssignReferences_2](https://github.com/LDMONTY007/Niner-Knockout/assets/69697953/2c34e98f-e3c3-470c-b456-adf7838262ab)
+
+### Setup Character Icon
+1. Assign the sprite, and prefab to the CharacterIcon ScriptableObject we created earlier. 
+- This is what determines the appearance of your character on the Selection Screen.
+   
+   ![SetupIcon](https://github.com/LDMONTY007/Niner-Knockout/assets/69697953/1c13bd4c-14a1-4383-88a2-508905248a25)
+
+
+### Adding your character to the Selection Screen.
+1. Navigate to the "Assets/Characters" folder and add your character icon to the "Selectable Characters" list.
+- This is where the character selection screen gets the data to display the character.
+- The Zoom parameter will zoom into the sprite relative to its pivot point. 
+  - If you wish to focus on a different part of the sprite, go into the sprite editor and move its pivot point to where you'd like it to focus.
+  
+  ![AddToIconList](https://github.com/LDMONTY007/Niner-Knockout/assets/69697953/509f1e03-f1cf-41b7-8ddf-6ce5d286fa71)
+
+2. Playing as your character
+- Open the "CharacterSelectScene" in "Assets/Scenes" and press the "Play" button at the top of the unity window. 
+
+  ![SelectSelectionSceneAndPlay](https://github.com/LDMONTY007/Niner-Knockout/assets/69697953/4d234399-6e79-4e11-a141-a4f5d16f35f2)
 
 
 

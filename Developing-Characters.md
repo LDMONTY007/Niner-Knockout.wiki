@@ -183,6 +183,17 @@ Place your sprites/2D art into the sprites folder and add your animations to the
   - Open your prefab and add an animator component to your sprite, set the animation controller reference to be the animator controller you just created.
   ![AddAnimatorComponent](https://github.com/LDMONTY007/Niner-Knockout/assets/69697953/46d59fdb-c8a9-4ffe-b681-4a31433df54b)
 
+4. Assign References
+  - Go into the prefab and assign the following references to your Character Script; Hurtbox, Launch Particles, Sprite Parent, and the Animator:
+     
+     ![AssignReferences_1](https://github.com/LDMONTY007/Niner-Knockout/assets/69697953/a4b60ded-8a1a-49e9-a4fb-6f4d05d017d4)
+
+  - Go into the prefab and assign your moveset reference to the moveset file you created earlier.
+      
+     ![AssignReferences_2](https://github.com/LDMONTY007/Niner-Knockout/assets/69697953/2c34e98f-e3c3-470c-b456-adf7838262ab)
+
+
+
 ### Required Base Layer Animations
 
   | Animation | Conditions | 

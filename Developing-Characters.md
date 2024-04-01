@@ -21,9 +21,6 @@ If you plan on contributing do not simply clone this repo, make a fork so that y
 
 That is, select "Fork" in the top right of the GitHub page to create a fork on your account. 
 
-> [!WARNING]
-> Do not go past this point, the setup is unfinished. We can talk more about it in person.
-
 ## Character Development
 
 In this tutorial, I will use words that come from the unity manual [here](https://docs.unity3d.com/Manual/UsingTheEditor.html). Please reference this if you don't understand which part of the interface I am referring to. 
